@@ -1,0 +1,122 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url('https://discord.com/assets/3c2ff5c3f21c7e7e8e5e.svg') center/cover;
+  background-color: #5865f2;
+  padding: 20px;
+}
+
+.auth-box {
+  background: #313338;
+  padding: 32px;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px 0 rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 480px;
+}
+
+.auth-box h1 {
+  color: #f2f3f5;
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.auth-subtitle {
+  color: #b5bac1;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: #b5bac1;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.form-group input {
+  background: #1e1f22;
+  border: 1px solid #1e1f22;
+  border-radius: 3px;
+  padding: 10px;
+  color: #dbdee1;
+  font-size: 16px;
+  transition: border-color 0.2s;
+  height: 40px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #00aff4;
+}
+
+.form-group input:hover {
+  border-color: #040405;
+}
+
+.error-message {
+  background: #f23f43;
+  color: #fff;
+  padding: 10px 12px;
+  border-radius: 3px;
+  font-size: 14px;
+  text-align: left;
+  font-weight: 500;
+}
+
+.auth-button {
+  background: #5865f2;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.17s;
+  margin-top: 4px;
+}
+
+.auth-button:hover:not(:disabled) {
+  background: #4752c4;
+}
+
+.auth-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.auth-link {
+  color: #949ba4;
+  font-size: 14px;
+  text-align: left;
+  margin-top: 4px;
+}
+
+.auth-link a {
+  color: #00aff4;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}

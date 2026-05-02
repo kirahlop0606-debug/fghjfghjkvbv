@@ -1,0 +1,150 @@
+.logs-container {
+  min-height: 100vh;
+  background: #36393f;
+  padding: 24px;
+}
+
+.logs-header {
+  max-width: 1000px;
+  margin: 0 auto 32px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.back-button {
+  background: #4e5058;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.back-button:hover {
+  background: #5d6169;
+}
+
+.logs-header h1 {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.logs-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.loading, .empty-state {
+  text-align: center;
+  color: #b9bbbe;
+  padding: 48px;
+  font-size: 16px;
+}
+
+.logs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.log-item {
+  background: #2f3136;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  gap: 16px;
+  transition: background 0.2s;
+}
+
+.log-item:hover {
+  background: #34373c;
+}
+
+.log-icon {
+  width: 48px;
+  height: 48px;
+  background: #5865f2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.log-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.log-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.log-device {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.log-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.log-status.success {
+  color: #3ba55d;
+  background: rgba(59, 165, 93, 0.1);
+}
+
+.log-status.failed {
+  color: #ed4245;
+  background: rgba(237, 66, 69, 0.1);
+}
+
+.log-meta {
+  display: flex;
+  gap: 24px;
+  color: #b9bbbe;
+  font-size: 14px;
+}
+
+.log-ip, .log-time {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .logs-container {
+    padding: 16px;
+  }
+
+  .log-main {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .log-meta {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
